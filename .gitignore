@@ -1,0 +1,5 @@
+/build
+debug.keystore
+test.jar
+native-build/ffmpeg-out
+*.apk
